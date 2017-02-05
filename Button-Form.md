@@ -33,3 +33,7 @@
 
         }
     ?>
+
+#### Putting it all together:
+
+These two parts exist on the same page: **target.php**. When the script is called without
